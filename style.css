@@ -1,0 +1,164 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  margin: 0;
+}
+h1{
+  text-align: center;
+  padding: 2vh;
+  color:#4e4eff;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background-color: #5fc2ff86;
+}
+nav{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #4e4eff;
+  height: 14vh;
+  background: linear-gradient(
+    to bottom,
+    #5fc2ff86,
+    #f8aeff6c,
+    white 100%
+  );
+  gap:2vh;
+}
+nav a{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding:2vh;
+  width: 20vw;
+  height: 10vh;
+  background: linear-gradient(
+    225deg,
+    #a8a8ff,
+    #aee0ff,
+    #e1b4ff
+  );
+  text-decoration: none;
+  /* color: rgb(255, 104, 210); */
+  box-shadow: 2px 2px 8px #4e4eff;
+  border: solid 2px #4e4eff;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+nav a:hover{
+  box-shadow: 2px 2px 8px rgba(255, 255, 255, 0.801);
+  border: solid 1px white;
+  background: linear-gradient(
+    225deg,
+    #4e4eff,
+    #5fc2ff,
+    #b765ee
+  );
+  color: aliceblue;
+  font-weight:bold;
+}
+/*za ostatak sajta koji je unikatan za sve stranice*/
+.intro{
+  display: flex;
+  flex-direction: column; /* određuje da se deca diva poređaju jedan ispod drugog vertikalno */
+  gap: 4vh;               /* razmak između svakog diva u odnosu na visinu prozora */
+  padding-top: 5vh;
+  padding-bottom: 5vh;
+  padding-left: 10vw;
+  padding-right: 10vw;
+  background: linear-gradient(
+    to bottom,
+    white,
+    #f8aeff3b,
+    #5fc2ff2c
+  );
+}
+
+.intro-box{
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #f2e9ff
+  );
+  border: 2px solid #4e4eff;
+  box-shadow: 2px 2px 8px #4e4eff6b;
+  padding-top: 3vh;
+  padding-bottom: 3vh;
+  padding-left: 3vw;
+  padding-right: 3vw;
+  border-radius: 12px; /* zaobljava uglove diva da deluje mekše i vizuelno prijatnije */
+}
+
+.intro-box h2{
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: #4e4eff;
+  margin-bottom: 1.5vh;
+  text-align: center;
+  letter-spacing: 0.08vw; /* letter-spacing u vw jedinici da ostane proporcionalno širini prozora */
+}
+
+.intro-box p{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #333;
+  line-height: 1.7; /* ne može direktno u vh/vw/px jer je relativno na font-size, lin-height je bez jedinice u CSS-u */
+  text-align: justify;
+  font-size: 2.5vh; /* koristimo vh da veličina teksta raste/smanjuje sa visinom prozora */
+}
+/*zbog oautoru.html:*/
+#kratko{
+  width: 100vw;
+  height: 74vh;
+}
+/*za mala-arkana.html:*/
+.dvorske-karte {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 4vh;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.dvorske-karte th,
+.dvorske-karte td {
+  border: 2px solid #4e4eff;
+  padding-top: 1.5vh;
+  padding-bottom: 1.5vh;
+  padding-left: 1vw;
+  padding-right: 1vw;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.dvorske-karte th {
+  background: linear-gradient(
+    135deg,
+    #a8a8ff,
+    #e1b4ff
+  );
+  color: #4e4eff;
+  font-size: 1.8vh;
+}
+
+.dvorske-karte td {
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #f2e9ff
+  );
+  color: #333;
+  font-size: 1.6vh;
+}
+
+.dvorske-karte img {
+  display: block;
+  margin: 0 auto 0.5vh auto;
+  max-width: 5vw;
+  height: auto;
+  border-radius: 4px; /* blago zaobljenje slike */
+}
+/*za velika-arkana.html*/
+#arc {
+  display: block; /* uklanja eventualne inline margine/razmake */
+  margin: 2vh auto;      /* centriranje slike horizontalno i razmak od vrha */
+  width: 60vw;
+}
